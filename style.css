@@ -1,5 +1,6 @@
 body{ 
     background-color: rgb(163, 84, 4);
+    display: grid;
     place-items: center;
 }
 
@@ -56,4 +57,32 @@ header{
     border-radius: 0.5rem;
     padding: 10px 15px;
 
+}
+
+.new {
+    margin: 20px auto; 
+    background-color: burlywood;
+    display: flex;
+    place-items: center;
+    border-radius: 10px;
+    align-items: center; 
+    height: 30px;
+    width: 90px;
+}
+
+.comment {
+    font-size: 20px;
+    height: 30px;
+    width: 200px;
+    background-color: burlywood;
+    color: red;
+    display: grid;
+    margin: 20px auto; 
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.hide {
+    display: none;
 }
